@@ -1,5 +1,3 @@
-// create json file with empty list called tasks
-// key is tasks and the value is an empty list
 {
-    "tasks": []
+  "tasks": []
 }
